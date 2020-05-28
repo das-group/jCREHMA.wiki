@@ -19,7 +19,7 @@ For the message verifier, the name of the signature algorithm is also an importa
 
 jREHMA already includes HmacSha256Authenticator which is an implementation of TbsAuthenticator. The code of this signature algorithm can be assessed here:
 
-[HmacSha256Authenticator](https://gitlab.com/thk.das/jREHMA/blob/master/src/main/java/de/thk/das/rest/security/http/rehma/sig/HmacSha256Authenticator.java)
+[HmacSha256Authenticator](https://github.com/das-th-koeln/jCREHMA/blob/master/src/main/java/de/thk/das/rest/security/http/crehma/sig/HmacSha256Authenticator.java)
 
 ## Defining a hash algorithm with BodyHasher
 The hash of the HTTP message body is an crucial part of the tbs string. The BodyHasher is an interface for implementing a hash algorithm for the HTTP message body. As with TbsAuthenticator, it has 3 to be implemented methods, too.
@@ -36,4 +36,4 @@ The hash method represents the core function of this interface as it returns the
 
 A SHA256 BodyHasher is already available in jREHMA. The complete source code of this class can be found here:
 
-[Sha256Hasher](https://gitlab.com/thk.das/jREHMA/blob/master/src/main/java/de/thk/das/rest/security/http/rehma/hash/Sha256Hasher.java)
+[Sha256Hasher](https://github.com/das-th-koeln/jCREHMA/blob/master/src/main/java/de/thk/das/rest/security/http/crehma/hash/Sha256Hasher.java)
